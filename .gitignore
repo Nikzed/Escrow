@@ -1,0 +1,11 @@
+/.bsp/
+/.scala-build/
+/.metals
+
+# IDE-specific files
+.idea/
+.vscode/
+*.iml
+
+# Environment variables
+.env
